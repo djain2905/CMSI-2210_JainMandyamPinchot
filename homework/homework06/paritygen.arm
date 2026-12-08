@@ -1,0 +1,34 @@
+        .section __TEXT,__text
+        .globl  _paritygen
+        .align  2
+
+_paritygen:
+        stp     x29, x30, [sp, #-32]!
+        mov     x29, sp
+
+        and     w1, w0, #0xFF
+        mov     w2, #0
+        mov     w3, #8
+count:  and     w4, w1, #1
+        add     w2, w2, w4
+        lsr     w1, w1, #1
+        subs    w3, w3, #1
+        b.ne    count
+
+        and     w2, w2, #1
+        eor     w2, w2, #1
+        str     x2, [x29, #16]
+
+        sub     sp, sp, #16
+        str     x2, [sp]
+        adrp    x0, format@PAGE
+        add     x0, x0, format@PAGEOFF
+        bl      _printf
+        add     sp, sp, #16
+
+        ldr     x0, [x29, #16]
+        ldp     x29, x30, [sp], #32
+        ret
+
+        .section __TEXT,__cstring
+format: .asciz  "%d\n"
