@@ -1,0 +1,79 @@
+
+
+Evaluation Criteria ~ homework06
+CMSI 2210 Section all Fall 2023
+=================================
+                        possible    score
+FINDGCD.NASM            --------    ------
+   nasm file assembles  [5 pts.]    5 pts.
+   nasm runs            [5 pts.]    5 pts.
+   output correct       [3 pts.]    3 pts.
+GCDFINDER
+   nasm file assembles  [5 pts.]    5 pts.
+   gcdFinder.c compiles [5 pts.]    5 pts.
+   link both files OK   [5 pts.]    5 pts.
+   nasm returns value   [5 pts.]    5 pts.
+   output correct       [3 pts.]    3 pts.
+PARITYGEN
+   nasm file assembles  [5 pts.]    5 pts.
+   nasm runs            [5 pts.]    5 pts.
+   output correct       [3 pts.]    3 pts.
+WHICHENDISUP
+   compiles no errors   [5 pts.]    5 pts.
+   runs no errors       [5 pts.]    5 pts.
+MAKENBOC.C
+   compiles no errors   [5 pts.]    5 pts.
+   uses previous func.  [5 pts.]    5 pts.
+   tester compiles      [5 pts.]    5 pts.
+   tester runs          [5 pts.]    5 pts.
+   output correct       [3 pts.]    3 pts.
+MAKENBO.NASM [Extra Credit]
+   nasm file assembles  [5 pts.]    0 pts.
+   link all files OK    [5 pts.]    0 pts.
+   calls "C" function   [5 pts.]    0 pts.
+   output correct       [3 pts.]    0 pts.
+
+==============================================================
+POSSIBLE SCORING VALUES
+------------------------
+Total possible points 82 points
+    Plus Extra Credit 18 points
+                    ----
+      Total possible 100 points
+--------------------------------------------------------------
+TOTAL EARNED POINTS:
+   you earned 82.00/82.00 which is 100% which is an A-plus
+
+==============================================================
+SPECIFIC COMMENTS/FEEDBACK:
+
+problem 1: findGCD.nasm OR findGCD.arm
+      perfect, works as specified
+problem 2: findGCDfunc.nasm OR findGCDfunc.arm & gcdFinder.c
+      perfect, works as specified
+problem 3: paritygen.nasm OR paritygen.arm
+      perfect, works as specified
+problem 4: whichEndIsUp.c
+      perfect, works as specified
+problem 5: makeNBOC.c & makeNBOCtest.c
+      perfect, works as specified
+problem 6: E.C. makeNBOC.c & makeNBON.nasm or makeNBON.arm
+      not attempted
+==============================================================
+SEMESTER HOMEWORK TOTALS:
+
+   homework01 ~   0.00% of  5 points =  0.00 points
+   homework02 ~  95.00% of  5 points =  4.75 points
+   homework03 ~ 100.00% of  5 points =  5.00 points
+   homework04 ~  85.00% of  5 points =  4.25 points
+   homework05 ~ 100.00% of 10 points = 10.00 points
+   homework06 ~ 100.00% of 10 points = 10.00 points
+                       semester total: 34.00 out of 40.00 = 85.00%
+                             which is a B on the homework
+
+Great work on this last assignment!
+
+It has been a pleasure having you all in class, and I look forward to having
+you in future classes and collaborating with you on your senior projects!
+
+Have a good holiday break!
