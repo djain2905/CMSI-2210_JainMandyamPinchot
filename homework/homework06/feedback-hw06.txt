@@ -1,7 +1,7 @@
 
 
 Evaluation Criteria ~ homework06
-CMSI 2210 Section all Fall 2023
+CMSI 2210 Section all Fall 2026
 =================================
                         possible    score
 FINDGCD.NASM            --------    ------
